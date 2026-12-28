@@ -1,0 +1,10 @@
+{
+    "Name": "FullPurge",
+    "Author": "Drakos Team",
+    "Punchline": "Removes blacklisted players in FFXIV from your view completely. No more Unknown 01s!",
+    "Description": "Purges blacklisted players from your chat, your party list, Crystalline Conflict, and the world around you. You can turn each feature on or off.\n\n/fullpurge opens the settings.\n/fullpurge off turns FullPurge off.\n/fullpurge on turns FullPurge on.",
+    "Tags": ["blacklist", "chat", "party", "visibility"],
+    "RepoUrl": "https://github.com/drakos-gg/FullPurge",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15
+}
